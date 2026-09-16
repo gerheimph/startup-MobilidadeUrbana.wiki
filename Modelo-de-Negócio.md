@@ -1,6 +1,6 @@
 # 💼 Seção 5: Modelo de Negócio
 
-<img width="1600" height="900" alt="WhatsApp Image 2026-09-15 at 14 17 40 (1)" src="https://github.com/user-attachments/assets/610acef9-0f4c-425f-a5ee-f95cf4cbeaff" />
+<img width="1600" height="800" alt="WhatsApp Image 2026-09-15 at 14 17 40 (1)" src="https://github.com/user-attachments/assets/610acef9-0f4c-425f-a5ee-f95cf4cbeaff" />
 
 
 ## 📑 Detalhamento do Business Model Canvas
