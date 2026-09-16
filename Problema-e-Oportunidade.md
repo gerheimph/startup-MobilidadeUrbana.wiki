@@ -1,4 +1,4 @@
-**Descrição do Problema Real**
+***Descrição do Problema Real***
 
 A gestão de mobilidade urbana e o planejamento de frotas enfrentam gargalos críticos devido à análise ineficiente e fragmentada dos dados de trânsito. Atualmente, órgãos públicos (Prefeituras, Governos, Órgãos de Trânsito) e empresas do setor privado (Empresas de Transporte Público, Transportadoras e Logística) tomam decisões baseadas em dados históricos defasados ou em diagnósticos superficiais que mostram onde há congestionamento, mas não explicam as suas causas reais (ex.: semáforos desalinhados, gargalos de infraestrutura, acidentes recorrentes ou obras não sinalizadas). 
 
@@ -12,13 +12,13 @@ Impacto Socioambiental: Aumento expressivo das emissões de gases poluentes e pe
 
 
 
-**A Oportunidade de Negócio**
+***A Oportunidade de Negócio***
 
 A oportunidade consiste em centralizar e transformar grandes volumes de dados brutos de trânsito em informações estratégicas e acionáveis. Por meio de uma plataforma baseada em inteligência artificial e APIs de mapas/localização, a startup atua na transição de um modelo de gestão reativo para um modelo preditivo e orientativo, permitindo que gestores públicos e privados identifiquem causas de gargalos, prevejam cenários críticos e reduzam atrasos e custos operacionais. 
 
 
  
-**Dados Secundários, Fontes e Evidências do Problema**
+***Dados Secundários, Fontes e Evidências do Problema***
 
 Custo Econômico dos Congestionamentos: Estudos da Federação das Indústrias do Estado de São Paulo (FIESP) e do IPEA apontam que o custo dos congestionamentos nas regiões metropolitanas brasileiras ultrapassa R$ 260 bilhões anuais em perda de produtividade e consumo desnecessário de combustível. 
 
