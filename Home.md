@@ -12,12 +12,12 @@ Apresentação geral da proposta e dos principais pontos do projeto.
 2. Problema e Oportunidade
 Descrição do problema identificado e da oportunidade de negócio relacionada.
 
-[Acessar Problema e Oportunidade](https://github.com/gerheimph/startup-MobilidadeUrbana/blob/main/Problema-e-Oportunidade.md)](https://github.com/gerheimph/startup-MobilidadeUrbana/wiki/Problema-e-Oportunidade)
+[Acessar Problema e Oportunidade](https://github.com/gerheimph/startup-MobilidadeUrbana/wiki/Problema-e-Oportunidade)
 
 3. Cliente e Descoberta
 Identificação do público-alvo e informações obtidas durante o processo de descoberta do cliente.
 
-[Acessar Cliente e Descoberta](https://github.com/gerheimph/startup-MobilidadeUrbana/blob/main/Resumo-Executivo.md)](https://github.com/gerheimph/startup-MobilidadeUrbana/wiki/Cliente-e-Descoberta)
+[Acessar Cliente e Descoberta](https://github.com/gerheimph/startup-MobilidadeUrbana/wiki/Cliente-e-Descoberta)
 
 4. Proposta de Valor e Mercado
 Apresentação da proposta de valor da startup e análise do mercado em que a solução está inserida.
@@ -27,4 +27,4 @@ Apresentação da proposta de valor da startup e análise do mercado em que a so
 5. Modelo de Negócio
 Descrição de como a startup pretende criar, entregar e capturar valor.
 
-[Acessar Modelo de Negócio](https://github.com/gerheimph/startup-MobilidadeUrbana/blob/main/Modelo-de-Negocio.md)](https://github.com/gerheimph/startup-MobilidadeUrbana/wiki/Modelo-de-Neg%C3%B3cio)
+[Acessar Modelo de Negócio](https://github.com/gerheimph/startup-MobilidadeUrbana/wiki/Modelo-de-Neg%C3%B3cio)
